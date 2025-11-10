@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VideoMeet Pro - Professional Video Conferencing</title>
+    
+    <!-- Jitsi Meet Library -->
+    <script src="https://meet.jit.si/libs/lib-jitsi-meet.min.js"></script>
+    
+    <!-- Alternative CDN for Jitsi Meet (fallback) -->
+    <script>
+      // Fallback loader for Jitsi Meet
+      if (!window.JitsiMeetJS) {
+        const script = document.createElement('script');
+        script.src = 'https://8x8.vc/libs/lib-jitsi-meet.min.js';
+        script.onerror = function() {
+          console.warn('Failed to load Jitsi Meet library from CDN');
+        };
+        document.head.appendChild(script);
+      }
+    </script>
+    
+    <!-- Preconnect to improve performance -->
+    <link rel="preconnect" href="https://meet.jit.si">
+    <link rel="preconnect" href="https://8x8.vc">
+    
+    <!-- Meta tags for SEO and social sharing -->
+    <meta name="description" content="Professional video conferencing with advanced features like whiteboard, polls, breakout rooms, and real-time collaboration.">
+    <meta name="keywords" content="video conferencing, online meetings, collaboration, whiteboard, polls, screen sharing">
+    <meta name="author" content="VideoMeet Pro">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-domain.com/">
+    <meta property="og:title" content="VideoMeet Pro - Professional Video Conferencing">
+    <meta property="og:description" content="Connect, collaborate, and create together with enterprise-grade video conferencing.">
+    <meta property="og:image" content="https://your-domain.com/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://your-domain.com/">
+    <meta property="twitter:title" content="VideoMeet Pro - Professional Video Conferencing">
+    <meta property="twitter:description" content="Connect, collaborate, and create together with enterprise-grade video conferencing.">
+    <meta property="twitter:image" content="https://your-domain.com/og-image.jpg">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
